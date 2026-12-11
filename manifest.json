@@ -1,0 +1,1773 @@
+{
+  "volumes_count": 20,
+  "total_plates": 235,
+  "total_pages": 530,
+  "sheets_count": 275,
+  "start_slot": 1024,
+  "end_slot": 1298,
+  "total_sheet_mb": 118.07,
+  "volumes": [
+    {
+      "vol_id": "z01",
+      "file": "z01.txt",
+      "jp_title": "日本の鳥類図譜",
+      "jp_sub": "シーボルト『日本動物誌：鳥類』",
+      "category": "日本の生き物",
+      "pub_year": 1850,
+      "max_death": 1884,
+      "institution": "Harvard University, Museum of Comparative Zoology, Ernst Mayr Library",
+      "item_url": "https://www.biodiversitylibrary.org/item/223586",
+      "barcode": "faunajaponicasi4sieb",
+      "plates": 12,
+      "pages": 27,
+      "sample_labels": [
+        "Tab. I",
+        "Tab. III",
+        "Tab. IV",
+        "Tab. V B"
+      ]
+    },
+    {
+      "vol_id": "z02",
+      "file": "z02.txt",
+      "jp_title": "日本のエビ・カニ甲殻類図譜",
+      "jp_sub": "シーボルト『日本動物誌：甲殻類』",
+      "category": "日本の生き物",
+      "pub_year": 1850,
+      "max_death": 1884,
+      "institution": "Harvard University, Museum of Comparative Zoology, Ernst Mayr Library",
+      "item_url": "https://www.biodiversitylibrary.org/item/217507",
+      "barcode": "faunajaponicasi1sieb",
+      "plates": 12,
+      "pages": 27,
+      "sample_labels": [
+        "Tab. IV",
+        "Tab. VIII",
+        "Tab. X",
+        "Tab. XIII"
+      ]
+    },
+    {
+      "vol_id": "z03",
+      "file": "z03.txt",
+      "jp_title": "アメリカの鳥類図譜",
+      "jp_sub": "オーデュボン『The Birds of America』",
+      "category": "世界の鳥類",
+      "pub_year": 1844,
+      "max_death": 1856,
+      "institution": "Smithsonian Libraries and Archives",
+      "item_url": "https://www.biodiversitylibrary.org/item/124981",
+      "barcode": "birdsofamericafr07audu",
+      "plates": 12,
+      "pages": 27,
+      "sample_labels": [
+        "Pl. 422",
+        "Pl. 445",
+        "Pl. 447",
+        "Pl. 448"
+      ]
+    },
+    {
+      "vol_id": "z04",
+      "file": "z04.txt",
+      "jp_title": "オーストラリアの鳥類図譜",
+      "jp_sub": "グールド『The Birds of Australia』",
+      "category": "世界の鳥類",
+      "pub_year": 1848,
+      "max_death": 1902,
+      "institution": "Smithsonian Libraries and Archives",
+      "item_url": "https://www.biodiversitylibrary.org/item/187062",
+      "barcode": "birdsAustraliav2Goul",
+      "plates": 12,
+      "pages": 27,
+      "sample_labels": [
+        "Plate 4",
+        "Plate 8",
+        "Plate 15",
+        "Plate 18"
+      ]
+    },
+    {
+      "vol_id": "z05",
+      "file": "z05.txt",
+      "jp_title": "世界の珍鳥図譜",
+      "jp_sub": "エドワーズ『Natural History of Uncommon Birds』",
+      "category": "世界の鳥類",
+      "pub_year": 1751,
+      "max_death": 1773,
+      "institution": "National Library Board, Singapore",
+      "item_url": "https://www.biodiversitylibrary.org/item/201093",
+      "barcode": "naturalhistoryu00Edwa",
+      "plates": 12,
+      "pages": 27,
+      "sample_labels": [
+        "Page 107",
+        "Page 119",
+        "Page 131",
+        "Page 138"
+      ]
+    },
+    {
+      "vol_id": "z06",
+      "file": "z06.txt",
+      "jp_title": "東インド諸島・熱帯魚類図譜",
+      "jp_sub": "ブレーカー『Atlas Ichthyologique Vol.1』",
+      "category": "魚類・海の生き物",
+      "pub_year": 1877,
+      "max_death": 1878,
+      "institution": "Smithsonian Libraries and Archives",
+      "item_url": "https://www.biodiversitylibrary.org/item/208346",
+      "barcode": "Atlasichthyolog1Blee",
+      "plates": 12,
+      "pages": 27,
+      "sample_labels": [
+        "Tab. IV",
+        "Tab. VI",
+        "Tab. VIII",
+        "Tab. IX"
+      ]
+    },
+    {
+      "vol_id": "z07",
+      "file": "z07.txt",
+      "jp_title": "英国の魚類図譜",
+      "jp_sub": "ドノヴァン『Natural History of British Fishes』",
+      "category": "魚類・海の生き物",
+      "pub_year": 1808,
+      "max_death": 1837,
+      "institution": "Naturalis Biodiversity Center",
+      "item_url": "https://www.biodiversitylibrary.org/item/217529",
+      "barcode": "naturalhistoryb1dono",
+      "plates": 12,
+      "pages": 27,
+      "sample_labels": [
+        "Pl. XXIV",
+        "Pl. II",
+        "Pl. XXXV",
+        "Pl. XLIV"
+      ]
+    },
+    {
+      "vol_id": "z08",
+      "file": "z08.txt",
+      "jp_title": "ユリと球根植物図譜",
+      "jp_sub": "ルドゥーテ『Les Liliacées』",
+      "category": "植物・花・蘭",
+      "pub_year": 1816,
+      "max_death": 1850,
+      "institution": "Missouri Botanical Garden, Peter H. Raven Library",
+      "item_url": "https://www.biodiversitylibrary.org/item/10271",
+      "barcode": "mobot31753002806724",
+      "plates": 12,
+      "pages": 27,
+      "sample_labels": [
+        "Plate 370",
+        "Plate 371"
+      ]
+    },
+    {
+      "vol_id": "z09",
+      "file": "z09.txt",
+      "jp_title": "世界の蘭（オーキッド）図譜",
+      "jp_sub": "リンデン『Lindenia: Iconography of Orchids』",
+      "category": "植物・花・蘭",
+      "pub_year": 1897,
+      "max_death": 1898,
+      "institution": "Missouri Botanical Garden, Peter H. Raven Library",
+      "item_url": "https://www.biodiversitylibrary.org/item/113456",
+      "barcode": "mobot31753002764782",
+      "plates": 12,
+      "pages": 27,
+      "sample_labels": [
+        "Pl. CCLXXXIX",
+        "Pl. CCXC",
+        "Pl. CCXCII",
+        "Pl. CCXCIII"
+      ]
+    },
+    {
+      "vol_id": "z10",
+      "file": "z10.txt",
+      "jp_title": "ボタニカル・マガジン花図譜",
+      "jp_sub": "カーティス『The Botanical Magazine』",
+      "category": "植物・花・蘭",
+      "pub_year": 1800,
+      "max_death": 1799,
+      "institution": "Missouri Botanical Garden, Peter H. Raven Library",
+      "item_url": "https://www.biodiversitylibrary.org/item/7352",
+      "barcode": "mobot31753002719661",
+      "plates": 12,
+      "pages": 27,
+      "sample_labels": [
+        "Plate 363",
+        "Plate 371",
+        "Plate 381",
+        "Plate 387"
+      ]
+    },
+    {
+      "vol_id": "z11",
+      "file": "z11.txt",
+      "jp_title": "フローラの神殿・古典植物名画",
+      "jp_sub": "ソーントン『New Illustration / Temple of Flora』",
+      "category": "植物・花・蘭",
+      "pub_year": 1807,
+      "max_death": 1778,
+      "institution": "Smithsonian Libraries and Archives",
+      "item_url": "https://www.biodiversitylibrary.org/item/127396",
+      "barcode": "Newillustration00Thor",
+      "plates": 7,
+      "pages": 17,
+      "sample_labels": [
+        "Plate CXXI",
+        "Plate CXXIV",
+        "Plate CXXXVII",
+        "Plate CXLI"
+      ]
+    },
+    {
+      "vol_id": "z12",
+      "file": "z12.txt",
+      "jp_title": "ドイツの野草・植物図譜",
+      "jp_sub": "シュトゥルム『Flora von Deutschland』",
+      "category": "植物・花・蘭",
+      "pub_year": 1907,
+      "max_death": 1942,
+      "institution": "Royal Botanic Gardens Kew, Library, Art & Archives",
+      "item_url": "https://www.biodiversitylibrary.org/item/245059",
+      "barcode": "jsturmsfloravonbd7stur",
+      "plates": 12,
+      "pages": 27,
+      "sample_labels": [
+        "Tafel 17"
+      ]
+    },
+    {
+      "vol_id": "z13",
+      "file": "z13.txt",
+      "jp_title": "メーリアンの昆虫と植物図譜",
+      "jp_sub": "メーリアン『De Europischen Insecten』",
+      "category": "昆虫・蝶",
+      "pub_year": 1730,
+      "max_death": 1717,
+      "institution": "Smithsonian Libraries and Archives",
+      "item_url": "https://www.biodiversitylibrary.org/item/130606",
+      "barcode": "Europischeninse00Meri",
+      "plates": 12,
+      "pages": 27,
+      "sample_labels": []
+    },
+    {
+      "vol_id": "z14",
+      "file": "z14.txt",
+      "jp_title": "英国の昆虫・蝶図譜",
+      "jp_sub": "カーティス『British Entomology』",
+      "category": "昆虫・蝶",
+      "pub_year": 1840,
+      "max_death": 1862,
+      "institution": "Smithsonian Libraries and Archives",
+      "item_url": "https://www.biodiversitylibrary.org/item/36514",
+      "barcode": "britishentomolog03curt",
+      "plates": 12,
+      "pages": 27,
+      "sample_labels": [
+        "Pl. 608",
+        "Pl. 436",
+        "Pl. 253",
+        "Pl. 423"
+      ]
+    },
+    {
+      "vol_id": "z15",
+      "file": "z15.txt",
+      "jp_title": "驚異の自然誌・蝶と博物標本図譜",
+      "jp_sub": "セバ『Thesaurus Vol.4』",
+      "category": "昆虫・蝶",
+      "pub_year": 1765,
+      "max_death": 1776,
+      "institution": "Smithsonian Libraries and Archives",
+      "item_url": "https://www.biodiversitylibrary.org/item/127760",
+      "barcode": "Locupletissimir4Seba",
+      "plates": 12,
+      "pages": 27,
+      "sample_labels": [
+        "TAB. VIII",
+        "TAB. XXI",
+        "TAB. XXIII",
+        "TAB. XXXI"
+      ]
+    },
+    {
+      "vol_id": "z16",
+      "file": "z16.txt",
+      "jp_title": "英国の貝類標本図鑑",
+      "jp_sub": "サワビー『Illustrated Index of British Shells』",
+      "category": "貝類・海の標本",
+      "pub_year": 1859,
+      "max_death": 1884,
+      "institution": "Harvard University, Museum of Comparative Zoology, Ernst Mayr Library",
+      "item_url": "https://www.biodiversitylibrary.org/item/48938",
+      "barcode": "illustratedindex00sowe",
+      "plates": 12,
+      "pages": 27,
+      "sample_labels": []
+    },
+    {
+      "vol_id": "z17",
+      "file": "z17.txt",
+      "jp_title": "鉱物・結晶・宝石図譜",
+      "jp_sub": "サワビー『British Mineralogy Vol.5』",
+      "category": "鉱物・結晶・宝石",
+      "pub_year": 1817,
+      "max_death": 1871,
+      "institution": "Smithsonian Libraries and Archives",
+      "item_url": "https://www.biodiversitylibrary.org/item/351725",
+      "barcode": "britishmineralo5sowe",
+      "plates": 12,
+      "pages": 27,
+      "sample_labels": [
+        "Tab. 421",
+        "Tab. 431",
+        "Tab. 447",
+        "Tab. 481"
+      ]
+    },
+    {
+      "vol_id": "z18",
+      "file": "z18.txt",
+      "jp_title": "フランス菌類・キノコ図譜",
+      "jp_sub": "ビュイヤール『Herbier de la France』",
+      "category": "キノコ・動物・爬虫類",
+      "pub_year": 1793,
+      "max_death": 1793,
+      "institution": "New York Botanical Garden, LuEsther T. Mertz Library",
+      "item_url": "https://www.biodiversitylibrary.org/item/25302",
+      "barcode": "herbierdelafranc148bull",
+      "plates": 12,
+      "pages": 27,
+      "sample_labels": [
+        "Pl. 12",
+        "Pl. 13",
+        "Pl. 14",
+        "Pl. 19"
+      ]
+    },
+    {
+      "vol_id": "z19",
+      "file": "z19.txt",
+      "jp_title": "北米の爬虫類・両生類図譜",
+      "jp_sub": "ホルブルック『North American Herpetology』",
+      "category": "キノコ・動物・爬虫類",
+      "pub_year": 1840,
+      "max_death": 1886,
+      "institution": "Smithsonian Libraries and Archives",
+      "item_url": "https://www.biodiversitylibrary.org/item/110598",
+      "barcode": "northamericanh02holb",
+      "plates": 12,
+      "pages": 27,
+      "sample_labels": [
+        "Plate I",
+        "Plate II",
+        "Plate V",
+        "Plate VI"
+      ]
+    },
+    {
+      "vol_id": "z20",
+      "file": "z20.txt",
+      "jp_title": "オーストラリアの哺乳類図譜",
+      "jp_sub": "クレフト『The Mammals of Australia』",
+      "category": "キノコ・動物・爬虫類",
+      "pub_year": 1871,
+      "max_death": 1910,
+      "institution": "Smithsonian Libraries and Archives",
+      "item_url": "https://www.biodiversitylibrary.org/item/228743",
+      "barcode": "mammalsaustrali00kref",
+      "plates": 12,
+      "pages": 27,
+      "sample_labels": [
+        "Plate III",
+        "Plate IV",
+        "Plate V",
+        "Plate VI"
+      ]
+    }
+  ],
+  "sheets": [
+    {
+      "slot": 1024,
+      "file": "z1024.jpg",
+      "bytes": 336625
+    },
+    {
+      "slot": 1025,
+      "file": "z1025.jpg",
+      "bytes": 517405
+    },
+    {
+      "slot": 1026,
+      "file": "z1026.jpg",
+      "bytes": 487301
+    },
+    {
+      "slot": 1027,
+      "file": "z1027.jpg",
+      "bytes": 406666
+    },
+    {
+      "slot": 1028,
+      "file": "z1028.jpg",
+      "bytes": 503531
+    },
+    {
+      "slot": 1029,
+      "file": "z1029.jpg",
+      "bytes": 523562
+    },
+    {
+      "slot": 1030,
+      "file": "z1030.jpg",
+      "bytes": 399231
+    },
+    {
+      "slot": 1031,
+      "file": "z1031.jpg",
+      "bytes": 502557
+    },
+    {
+      "slot": 1032,
+      "file": "z1032.jpg",
+      "bytes": 499089
+    },
+    {
+      "slot": 1033,
+      "file": "z1033.jpg",
+      "bytes": 631647
+    },
+    {
+      "slot": 1034,
+      "file": "z1034.jpg",
+      "bytes": 497588
+    },
+    {
+      "slot": 1035,
+      "file": "z1035.jpg",
+      "bytes": 514031
+    },
+    {
+      "slot": 1036,
+      "file": "z1036.jpg",
+      "bytes": 554994
+    },
+    {
+      "slot": 1037,
+      "file": "z1037.jpg",
+      "bytes": 183554
+    },
+    {
+      "slot": 1038,
+      "file": "z1038.jpg",
+      "bytes": 399986
+    },
+    {
+      "slot": 1039,
+      "file": "z1039.jpg",
+      "bytes": 540979
+    },
+    {
+      "slot": 1040,
+      "file": "z1040.jpg",
+      "bytes": 466237
+    },
+    {
+      "slot": 1041,
+      "file": "z1041.jpg",
+      "bytes": 515389
+    },
+    {
+      "slot": 1042,
+      "file": "z1042.jpg",
+      "bytes": 474070
+    },
+    {
+      "slot": 1043,
+      "file": "z1043.jpg",
+      "bytes": 529465
+    },
+    {
+      "slot": 1044,
+      "file": "z1044.jpg",
+      "bytes": 501182
+    },
+    {
+      "slot": 1045,
+      "file": "z1045.jpg",
+      "bytes": 332745
+    },
+    {
+      "slot": 1046,
+      "file": "z1046.jpg",
+      "bytes": 488489
+    },
+    {
+      "slot": 1047,
+      "file": "z1047.jpg",
+      "bytes": 617805
+    },
+    {
+      "slot": 1048,
+      "file": "z1048.jpg",
+      "bytes": 447644
+    },
+    {
+      "slot": 1049,
+      "file": "z1049.jpg",
+      "bytes": 667124
+    },
+    {
+      "slot": 1050,
+      "file": "z1050.jpg",
+      "bytes": 374122
+    },
+    {
+      "slot": 1051,
+      "file": "z1051.jpg",
+      "bytes": 184721
+    },
+    {
+      "slot": 1052,
+      "file": "z1052.jpg",
+      "bytes": 372582
+    },
+    {
+      "slot": 1053,
+      "file": "z1053.jpg",
+      "bytes": 676017
+    },
+    {
+      "slot": 1054,
+      "file": "z1054.jpg",
+      "bytes": 493746
+    },
+    {
+      "slot": 1055,
+      "file": "z1055.jpg",
+      "bytes": 539692
+    },
+    {
+      "slot": 1056,
+      "file": "z1056.jpg",
+      "bytes": 652065
+    },
+    {
+      "slot": 1057,
+      "file": "z1057.jpg",
+      "bytes": 694377
+    },
+    {
+      "slot": 1058,
+      "file": "z1058.jpg",
+      "bytes": 463854
+    },
+    {
+      "slot": 1059,
+      "file": "z1059.jpg",
+      "bytes": 463853
+    },
+    {
+      "slot": 1060,
+      "file": "z1060.jpg",
+      "bytes": 394872
+    },
+    {
+      "slot": 1061,
+      "file": "z1061.jpg",
+      "bytes": 451753
+    },
+    {
+      "slot": 1062,
+      "file": "z1062.jpg",
+      "bytes": 592494
+    },
+    {
+      "slot": 1063,
+      "file": "z1063.jpg",
+      "bytes": 491257
+    },
+    {
+      "slot": 1064,
+      "file": "z1064.jpg",
+      "bytes": 394016
+    },
+    {
+      "slot": 1065,
+      "file": "z1065.jpg",
+      "bytes": 147094
+    },
+    {
+      "slot": 1066,
+      "file": "z1066.jpg",
+      "bytes": 347329
+    },
+    {
+      "slot": 1067,
+      "file": "z1067.jpg",
+      "bytes": 489175
+    },
+    {
+      "slot": 1068,
+      "file": "z1068.jpg",
+      "bytes": 567701
+    },
+    {
+      "slot": 1069,
+      "file": "z1069.jpg",
+      "bytes": 474914
+    },
+    {
+      "slot": 1070,
+      "file": "z1070.jpg",
+      "bytes": 474517
+    },
+    {
+      "slot": 1071,
+      "file": "z1071.jpg",
+      "bytes": 517771
+    },
+    {
+      "slot": 1072,
+      "file": "z1072.jpg",
+      "bytes": 526984
+    },
+    {
+      "slot": 1073,
+      "file": "z1073.jpg",
+      "bytes": 413392
+    },
+    {
+      "slot": 1074,
+      "file": "z1074.jpg",
+      "bytes": 417283
+    },
+    {
+      "slot": 1075,
+      "file": "z1075.jpg",
+      "bytes": 347113
+    },
+    {
+      "slot": 1076,
+      "file": "z1076.jpg",
+      "bytes": 489040
+    },
+    {
+      "slot": 1077,
+      "file": "z1077.jpg",
+      "bytes": 512953
+    },
+    {
+      "slot": 1078,
+      "file": "z1078.jpg",
+      "bytes": 412784
+    },
+    {
+      "slot": 1079,
+      "file": "z1079.jpg",
+      "bytes": 153967
+    },
+    {
+      "slot": 1080,
+      "file": "z1080.jpg",
+      "bytes": 381865
+    },
+    {
+      "slot": 1081,
+      "file": "z1081.jpg",
+      "bytes": 561458
+    },
+    {
+      "slot": 1082,
+      "file": "z1082.jpg",
+      "bytes": 541993
+    },
+    {
+      "slot": 1083,
+      "file": "z1083.jpg",
+      "bytes": 565514
+    },
+    {
+      "slot": 1084,
+      "file": "z1084.jpg",
+      "bytes": 579521
+    },
+    {
+      "slot": 1085,
+      "file": "z1085.jpg",
+      "bytes": 598469
+    },
+    {
+      "slot": 1086,
+      "file": "z1086.jpg",
+      "bytes": 555344
+    },
+    {
+      "slot": 1087,
+      "file": "z1087.jpg",
+      "bytes": 579637
+    },
+    {
+      "slot": 1088,
+      "file": "z1088.jpg",
+      "bytes": 543290
+    },
+    {
+      "slot": 1089,
+      "file": "z1089.jpg",
+      "bytes": 587881
+    },
+    {
+      "slot": 1090,
+      "file": "z1090.jpg",
+      "bytes": 645633
+    },
+    {
+      "slot": 1091,
+      "file": "z1091.jpg",
+      "bytes": 601276
+    },
+    {
+      "slot": 1092,
+      "file": "z1092.jpg",
+      "bytes": 584394
+    },
+    {
+      "slot": 1093,
+      "file": "z1093.jpg",
+      "bytes": 162047
+    },
+    {
+      "slot": 1094,
+      "file": "z1094.jpg",
+      "bytes": 320391
+    },
+    {
+      "slot": 1095,
+      "file": "z1095.jpg",
+      "bytes": 480359
+    },
+    {
+      "slot": 1096,
+      "file": "z1096.jpg",
+      "bytes": 471959
+    },
+    {
+      "slot": 1097,
+      "file": "z1097.jpg",
+      "bytes": 502266
+    },
+    {
+      "slot": 1098,
+      "file": "z1098.jpg",
+      "bytes": 509937
+    },
+    {
+      "slot": 1099,
+      "file": "z1099.jpg",
+      "bytes": 510500
+    },
+    {
+      "slot": 1100,
+      "file": "z1100.jpg",
+      "bytes": 499377
+    },
+    {
+      "slot": 1101,
+      "file": "z1101.jpg",
+      "bytes": 523032
+    },
+    {
+      "slot": 1102,
+      "file": "z1102.jpg",
+      "bytes": 523050
+    },
+    {
+      "slot": 1103,
+      "file": "z1103.jpg",
+      "bytes": 497031
+    },
+    {
+      "slot": 1104,
+      "file": "z1104.jpg",
+      "bytes": 475334
+    },
+    {
+      "slot": 1105,
+      "file": "z1105.jpg",
+      "bytes": 510622
+    },
+    {
+      "slot": 1106,
+      "file": "z1106.jpg",
+      "bytes": 543126
+    },
+    {
+      "slot": 1107,
+      "file": "z1107.jpg",
+      "bytes": 147830
+    },
+    {
+      "slot": 1108,
+      "file": "z1108.jpg",
+      "bytes": 324478
+    },
+    {
+      "slot": 1109,
+      "file": "z1109.jpg",
+      "bytes": 399804
+    },
+    {
+      "slot": 1110,
+      "file": "z1110.jpg",
+      "bytes": 352532
+    },
+    {
+      "slot": 1111,
+      "file": "z1111.jpg",
+      "bytes": 370157
+    },
+    {
+      "slot": 1112,
+      "file": "z1112.jpg",
+      "bytes": 398923
+    },
+    {
+      "slot": 1113,
+      "file": "z1113.jpg",
+      "bytes": 405841
+    },
+    {
+      "slot": 1114,
+      "file": "z1114.jpg",
+      "bytes": 362478
+    },
+    {
+      "slot": 1115,
+      "file": "z1115.jpg",
+      "bytes": 355310
+    },
+    {
+      "slot": 1116,
+      "file": "z1116.jpg",
+      "bytes": 407503
+    },
+    {
+      "slot": 1117,
+      "file": "z1117.jpg",
+      "bytes": 370797
+    },
+    {
+      "slot": 1118,
+      "file": "z1118.jpg",
+      "bytes": 360756
+    },
+    {
+      "slot": 1119,
+      "file": "z1119.jpg",
+      "bytes": 362635
+    },
+    {
+      "slot": 1120,
+      "file": "z1120.jpg",
+      "bytes": 374141
+    },
+    {
+      "slot": 1121,
+      "file": "z1121.jpg",
+      "bytes": 164023
+    },
+    {
+      "slot": 1122,
+      "file": "z1122.jpg",
+      "bytes": 389607
+    },
+    {
+      "slot": 1123,
+      "file": "z1123.jpg",
+      "bytes": 575777
+    },
+    {
+      "slot": 1124,
+      "file": "z1124.jpg",
+      "bytes": 597840
+    },
+    {
+      "slot": 1125,
+      "file": "z1125.jpg",
+      "bytes": 406643
+    },
+    {
+      "slot": 1126,
+      "file": "z1126.jpg",
+      "bytes": 405015
+    },
+    {
+      "slot": 1127,
+      "file": "z1127.jpg",
+      "bytes": 521309
+    },
+    {
+      "slot": 1128,
+      "file": "z1128.jpg",
+      "bytes": 552985
+    },
+    {
+      "slot": 1129,
+      "file": "z1129.jpg",
+      "bytes": 539503
+    },
+    {
+      "slot": 1130,
+      "file": "z1130.jpg",
+      "bytes": 558605
+    },
+    {
+      "slot": 1131,
+      "file": "z1131.jpg",
+      "bytes": 537447
+    },
+    {
+      "slot": 1132,
+      "file": "z1132.jpg",
+      "bytes": 519810
+    },
+    {
+      "slot": 1133,
+      "file": "z1133.jpg",
+      "bytes": 532616
+    },
+    {
+      "slot": 1134,
+      "file": "z1134.jpg",
+      "bytes": 538202
+    },
+    {
+      "slot": 1135,
+      "file": "z1135.jpg",
+      "bytes": 160060
+    },
+    {
+      "slot": 1136,
+      "file": "z1136.jpg",
+      "bytes": 331494
+    },
+    {
+      "slot": 1137,
+      "file": "z1137.jpg",
+      "bytes": 573386
+    },
+    {
+      "slot": 1138,
+      "file": "z1138.jpg",
+      "bytes": 502374
+    },
+    {
+      "slot": 1139,
+      "file": "z1139.jpg",
+      "bytes": 520049
+    },
+    {
+      "slot": 1140,
+      "file": "z1140.jpg",
+      "bytes": 570415
+    },
+    {
+      "slot": 1141,
+      "file": "z1141.jpg",
+      "bytes": 583046
+    },
+    {
+      "slot": 1142,
+      "file": "z1142.jpg",
+      "bytes": 516061
+    },
+    {
+      "slot": 1143,
+      "file": "z1143.jpg",
+      "bytes": 499505
+    },
+    {
+      "slot": 1144,
+      "file": "z1144.jpg",
+      "bytes": 534020
+    },
+    {
+      "slot": 1145,
+      "file": "z1145.jpg",
+      "bytes": 538963
+    },
+    {
+      "slot": 1146,
+      "file": "z1146.jpg",
+      "bytes": 520470
+    },
+    {
+      "slot": 1147,
+      "file": "z1147.jpg",
+      "bytes": 561086
+    },
+    {
+      "slot": 1148,
+      "file": "z1148.jpg",
+      "bytes": 538737
+    },
+    {
+      "slot": 1149,
+      "file": "z1149.jpg",
+      "bytes": 144895
+    },
+    {
+      "slot": 1150,
+      "file": "z1150.jpg",
+      "bytes": 339047
+    },
+    {
+      "slot": 1151,
+      "file": "z1151.jpg",
+      "bytes": 473466
+    },
+    {
+      "slot": 1152,
+      "file": "z1152.jpg",
+      "bytes": 450787
+    },
+    {
+      "slot": 1153,
+      "file": "z1153.jpg",
+      "bytes": 416844
+    },
+    {
+      "slot": 1154,
+      "file": "z1154.jpg",
+      "bytes": 424542
+    },
+    {
+      "slot": 1155,
+      "file": "z1155.jpg",
+      "bytes": 458278
+    },
+    {
+      "slot": 1156,
+      "file": "z1156.jpg",
+      "bytes": 420949
+    },
+    {
+      "slot": 1157,
+      "file": "z1157.jpg",
+      "bytes": 427699
+    },
+    {
+      "slot": 1158,
+      "file": "z1158.jpg",
+      "bytes": 429817
+    },
+    {
+      "slot": 1159,
+      "file": "z1159.jpg",
+      "bytes": 465828
+    },
+    {
+      "slot": 1160,
+      "file": "z1160.jpg",
+      "bytes": 496237
+    },
+    {
+      "slot": 1161,
+      "file": "z1161.jpg",
+      "bytes": 474678
+    },
+    {
+      "slot": 1162,
+      "file": "z1162.jpg",
+      "bytes": 476560
+    },
+    {
+      "slot": 1163,
+      "file": "z1163.jpg",
+      "bytes": 150528
+    },
+    {
+      "slot": 1164,
+      "file": "z1164.jpg",
+      "bytes": 330730
+    },
+    {
+      "slot": 1165,
+      "file": "z1165.jpg",
+      "bytes": 528118
+    },
+    {
+      "slot": 1166,
+      "file": "z1166.jpg",
+      "bytes": 487270
+    },
+    {
+      "slot": 1167,
+      "file": "z1167.jpg",
+      "bytes": 494898
+    },
+    {
+      "slot": 1168,
+      "file": "z1168.jpg",
+      "bytes": 492888
+    },
+    {
+      "slot": 1169,
+      "file": "z1169.jpg",
+      "bytes": 505634
+    },
+    {
+      "slot": 1170,
+      "file": "z1170.jpg",
+      "bytes": 432143
+    },
+    {
+      "slot": 1171,
+      "file": "z1171.jpg",
+      "bytes": 579510
+    },
+    {
+      "slot": 1172,
+      "file": "z1172.jpg",
+      "bytes": 160007
+    },
+    {
+      "slot": 1173,
+      "file": "z1173.jpg",
+      "bytes": 386193
+    },
+    {
+      "slot": 1174,
+      "file": "z1174.jpg",
+      "bytes": 416085
+    },
+    {
+      "slot": 1175,
+      "file": "z1175.jpg",
+      "bytes": 418984
+    },
+    {
+      "slot": 1176,
+      "file": "z1176.jpg",
+      "bytes": 411756
+    },
+    {
+      "slot": 1177,
+      "file": "z1177.jpg",
+      "bytes": 493529
+    },
+    {
+      "slot": 1178,
+      "file": "z1178.jpg",
+      "bytes": 472718
+    },
+    {
+      "slot": 1179,
+      "file": "z1179.jpg",
+      "bytes": 437804
+    },
+    {
+      "slot": 1180,
+      "file": "z1180.jpg",
+      "bytes": 468082
+    },
+    {
+      "slot": 1181,
+      "file": "z1181.jpg",
+      "bytes": 388885
+    },
+    {
+      "slot": 1182,
+      "file": "z1182.jpg",
+      "bytes": 440404
+    },
+    {
+      "slot": 1183,
+      "file": "z1183.jpg",
+      "bytes": 392055
+    },
+    {
+      "slot": 1184,
+      "file": "z1184.jpg",
+      "bytes": 338910
+    },
+    {
+      "slot": 1185,
+      "file": "z1185.jpg",
+      "bytes": 428601
+    },
+    {
+      "slot": 1186,
+      "file": "z1186.jpg",
+      "bytes": 166871
+    },
+    {
+      "slot": 1187,
+      "file": "z1187.jpg",
+      "bytes": 366758
+    },
+    {
+      "slot": 1188,
+      "file": "z1188.jpg",
+      "bytes": 701821
+    },
+    {
+      "slot": 1189,
+      "file": "z1189.jpg",
+      "bytes": 408168
+    },
+    {
+      "slot": 1190,
+      "file": "z1190.jpg",
+      "bytes": 421966
+    },
+    {
+      "slot": 1191,
+      "file": "z1191.jpg",
+      "bytes": 438996
+    },
+    {
+      "slot": 1192,
+      "file": "z1192.jpg",
+      "bytes": 436351
+    },
+    {
+      "slot": 1193,
+      "file": "z1193.jpg",
+      "bytes": 463671
+    },
+    {
+      "slot": 1194,
+      "file": "z1194.jpg",
+      "bytes": 513715
+    },
+    {
+      "slot": 1195,
+      "file": "z1195.jpg",
+      "bytes": 506767
+    },
+    {
+      "slot": 1196,
+      "file": "z1196.jpg",
+      "bytes": 512849
+    },
+    {
+      "slot": 1197,
+      "file": "z1197.jpg",
+      "bytes": 545553
+    },
+    {
+      "slot": 1198,
+      "file": "z1198.jpg",
+      "bytes": 489563
+    },
+    {
+      "slot": 1199,
+      "file": "z1199.jpg",
+      "bytes": 525054
+    },
+    {
+      "slot": 1200,
+      "file": "z1200.jpg",
+      "bytes": 153243
+    },
+    {
+      "slot": 1201,
+      "file": "z1201.jpg",
+      "bytes": 286306
+    },
+    {
+      "slot": 1202,
+      "file": "z1202.jpg",
+      "bytes": 406920
+    },
+    {
+      "slot": 1203,
+      "file": "z1203.jpg",
+      "bytes": 315755
+    },
+    {
+      "slot": 1204,
+      "file": "z1204.jpg",
+      "bytes": 328173
+    },
+    {
+      "slot": 1205,
+      "file": "z1205.jpg",
+      "bytes": 351109
+    },
+    {
+      "slot": 1206,
+      "file": "z1206.jpg",
+      "bytes": 404605
+    },
+    {
+      "slot": 1207,
+      "file": "z1207.jpg",
+      "bytes": 348148
+    },
+    {
+      "slot": 1208,
+      "file": "z1208.jpg",
+      "bytes": 333778
+    },
+    {
+      "slot": 1209,
+      "file": "z1209.jpg",
+      "bytes": 347188
+    },
+    {
+      "slot": 1210,
+      "file": "z1210.jpg",
+      "bytes": 318326
+    },
+    {
+      "slot": 1211,
+      "file": "z1211.jpg",
+      "bytes": 326511
+    },
+    {
+      "slot": 1212,
+      "file": "z1212.jpg",
+      "bytes": 328708
+    },
+    {
+      "slot": 1213,
+      "file": "z1213.jpg",
+      "bytes": 344484
+    },
+    {
+      "slot": 1214,
+      "file": "z1214.jpg",
+      "bytes": 153259
+    },
+    {
+      "slot": 1215,
+      "file": "z1215.jpg",
+      "bytes": 387182
+    },
+    {
+      "slot": 1216,
+      "file": "z1216.jpg",
+      "bytes": 466268
+    },
+    {
+      "slot": 1217,
+      "file": "z1217.jpg",
+      "bytes": 511528
+    },
+    {
+      "slot": 1218,
+      "file": "z1218.jpg",
+      "bytes": 432002
+    },
+    {
+      "slot": 1219,
+      "file": "z1219.jpg",
+      "bytes": 437200
+    },
+    {
+      "slot": 1220,
+      "file": "z1220.jpg",
+      "bytes": 383261
+    },
+    {
+      "slot": 1221,
+      "file": "z1221.jpg",
+      "bytes": 377709
+    },
+    {
+      "slot": 1222,
+      "file": "z1222.jpg",
+      "bytes": 383754
+    },
+    {
+      "slot": 1223,
+      "file": "z1223.jpg",
+      "bytes": 395640
+    },
+    {
+      "slot": 1224,
+      "file": "z1224.jpg",
+      "bytes": 490900
+    },
+    {
+      "slot": 1225,
+      "file": "z1225.jpg",
+      "bytes": 368388
+    },
+    {
+      "slot": 1226,
+      "file": "z1226.jpg",
+      "bytes": 566245
+    },
+    {
+      "slot": 1227,
+      "file": "z1227.jpg",
+      "bytes": 436203
+    },
+    {
+      "slot": 1228,
+      "file": "z1228.jpg",
+      "bytes": 175670
+    },
+    {
+      "slot": 1229,
+      "file": "z1229.jpg",
+      "bytes": 328139
+    },
+    {
+      "slot": 1230,
+      "file": "z1230.jpg",
+      "bytes": 390632
+    },
+    {
+      "slot": 1231,
+      "file": "z1231.jpg",
+      "bytes": 424852
+    },
+    {
+      "slot": 1232,
+      "file": "z1232.jpg",
+      "bytes": 395072
+    },
+    {
+      "slot": 1233,
+      "file": "z1233.jpg",
+      "bytes": 390211
+    },
+    {
+      "slot": 1234,
+      "file": "z1234.jpg",
+      "bytes": 395262
+    },
+    {
+      "slot": 1235,
+      "file": "z1235.jpg",
+      "bytes": 322876
+    },
+    {
+      "slot": 1236,
+      "file": "z1236.jpg",
+      "bytes": 324352
+    },
+    {
+      "slot": 1237,
+      "file": "z1237.jpg",
+      "bytes": 320142
+    },
+    {
+      "slot": 1238,
+      "file": "z1238.jpg",
+      "bytes": 428888
+    },
+    {
+      "slot": 1239,
+      "file": "z1239.jpg",
+      "bytes": 317497
+    },
+    {
+      "slot": 1240,
+      "file": "z1240.jpg",
+      "bytes": 344015
+    },
+    {
+      "slot": 1241,
+      "file": "z1241.jpg",
+      "bytes": 305507
+    },
+    {
+      "slot": 1242,
+      "file": "z1242.jpg",
+      "bytes": 159370
+    },
+    {
+      "slot": 1243,
+      "file": "z1243.jpg",
+      "bytes": 353109
+    },
+    {
+      "slot": 1244,
+      "file": "z1244.jpg",
+      "bytes": 444633
+    },
+    {
+      "slot": 1245,
+      "file": "z1245.jpg",
+      "bytes": 462642
+    },
+    {
+      "slot": 1246,
+      "file": "z1246.jpg",
+      "bytes": 522198
+    },
+    {
+      "slot": 1247,
+      "file": "z1247.jpg",
+      "bytes": 525135
+    },
+    {
+      "slot": 1248,
+      "file": "z1248.jpg",
+      "bytes": 470646
+    },
+    {
+      "slot": 1249,
+      "file": "z1249.jpg",
+      "bytes": 499583
+    },
+    {
+      "slot": 1250,
+      "file": "z1250.jpg",
+      "bytes": 473593
+    },
+    {
+      "slot": 1251,
+      "file": "z1251.jpg",
+      "bytes": 436030
+    },
+    {
+      "slot": 1252,
+      "file": "z1252.jpg",
+      "bytes": 418903
+    },
+    {
+      "slot": 1253,
+      "file": "z1253.jpg",
+      "bytes": 515554
+    },
+    {
+      "slot": 1254,
+      "file": "z1254.jpg",
+      "bytes": 559093
+    },
+    {
+      "slot": 1255,
+      "file": "z1255.jpg",
+      "bytes": 529278
+    },
+    {
+      "slot": 1256,
+      "file": "z1256.jpg",
+      "bytes": 170364
+    },
+    {
+      "slot": 1257,
+      "file": "z1257.jpg",
+      "bytes": 368921
+    },
+    {
+      "slot": 1258,
+      "file": "z1258.jpg",
+      "bytes": 530845
+    },
+    {
+      "slot": 1259,
+      "file": "z1259.jpg",
+      "bytes": 522742
+    },
+    {
+      "slot": 1260,
+      "file": "z1260.jpg",
+      "bytes": 555784
+    },
+    {
+      "slot": 1261,
+      "file": "z1261.jpg",
+      "bytes": 601220
+    },
+    {
+      "slot": 1262,
+      "file": "z1262.jpg",
+      "bytes": 449981
+    },
+    {
+      "slot": 1263,
+      "file": "z1263.jpg",
+      "bytes": 504640
+    },
+    {
+      "slot": 1264,
+      "file": "z1264.jpg",
+      "bytes": 469958
+    },
+    {
+      "slot": 1265,
+      "file": "z1265.jpg",
+      "bytes": 531983
+    },
+    {
+      "slot": 1266,
+      "file": "z1266.jpg",
+      "bytes": 521563
+    },
+    {
+      "slot": 1267,
+      "file": "z1267.jpg",
+      "bytes": 554737
+    },
+    {
+      "slot": 1268,
+      "file": "z1268.jpg",
+      "bytes": 471334
+    },
+    {
+      "slot": 1269,
+      "file": "z1269.jpg",
+      "bytes": 473473
+    },
+    {
+      "slot": 1270,
+      "file": "z1270.jpg",
+      "bytes": 148835
+    },
+    {
+      "slot": 1271,
+      "file": "z1271.jpg",
+      "bytes": 327492
+    },
+    {
+      "slot": 1272,
+      "file": "z1272.jpg",
+      "bytes": 548176
+    },
+    {
+      "slot": 1273,
+      "file": "z1273.jpg",
+      "bytes": 592058
+    },
+    {
+      "slot": 1274,
+      "file": "z1274.jpg",
+      "bytes": 517694
+    },
+    {
+      "slot": 1275,
+      "file": "z1275.jpg",
+      "bytes": 526537
+    },
+    {
+      "slot": 1276,
+      "file": "z1276.jpg",
+      "bytes": 474627
+    },
+    {
+      "slot": 1277,
+      "file": "z1277.jpg",
+      "bytes": 466318
+    },
+    {
+      "slot": 1278,
+      "file": "z1278.jpg",
+      "bytes": 514543
+    },
+    {
+      "slot": 1279,
+      "file": "z1279.jpg",
+      "bytes": 516827
+    },
+    {
+      "slot": 1280,
+      "file": "z1280.jpg",
+      "bytes": 527361
+    },
+    {
+      "slot": 1281,
+      "file": "z1281.jpg",
+      "bytes": 473273
+    },
+    {
+      "slot": 1282,
+      "file": "z1282.jpg",
+      "bytes": 468209
+    },
+    {
+      "slot": 1283,
+      "file": "z1283.jpg",
+      "bytes": 495557
+    },
+    {
+      "slot": 1284,
+      "file": "z1284.jpg",
+      "bytes": 170258
+    },
+    {
+      "slot": 1285,
+      "file": "z1285.jpg",
+      "bytes": 353932
+    },
+    {
+      "slot": 1286,
+      "file": "z1286.jpg",
+      "bytes": 615223
+    },
+    {
+      "slot": 1287,
+      "file": "z1287.jpg",
+      "bytes": 633782
+    },
+    {
+      "slot": 1288,
+      "file": "z1288.jpg",
+      "bytes": 679261
+    },
+    {
+      "slot": 1289,
+      "file": "z1289.jpg",
+      "bytes": 547491
+    },
+    {
+      "slot": 1290,
+      "file": "z1290.jpg",
+      "bytes": 592550
+    },
+    {
+      "slot": 1291,
+      "file": "z1291.jpg",
+      "bytes": 627198
+    },
+    {
+      "slot": 1292,
+      "file": "z1292.jpg",
+      "bytes": 585614
+    },
+    {
+      "slot": 1293,
+      "file": "z1293.jpg",
+      "bytes": 679185
+    },
+    {
+      "slot": 1294,
+      "file": "z1294.jpg",
+      "bytes": 631961
+    },
+    {
+      "slot": 1295,
+      "file": "z1295.jpg",
+      "bytes": 630276
+    },
+    {
+      "slot": 1296,
+      "file": "z1296.jpg",
+      "bytes": 633202
+    },
+    {
+      "slot": 1297,
+      "file": "z1297.jpg",
+      "bytes": 550100
+    },
+    {
+      "slot": 1298,
+      "file": "z1298.jpg",
+      "bytes": 172600
+    }
+  ]
+}
